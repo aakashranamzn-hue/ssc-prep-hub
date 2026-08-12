@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSC Prep Hub</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f7fb;color:#172033}
+header{background:linear-gradient(135deg,#173b7a,#2563eb);color:white;padding:28px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font-size:28px;font-weight:800}
+nav a{color:white;text-decoration:none;margin:0 10px;font-weight:600}
+.hero{padding:55px 6%;background:white}
+.hero h1{font-size:42px;margin-bottom:12px}
+.hero p{font-size:18px;color:#596579;max-width:650px;line-height:1.6}
+.btn{display:inline-block;margin-top:22px;background:#2563eb;color:white;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:700}
+.container{padding:35px 6%}
+h2{margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;padding:22px;border-radius:15px;box-shadow:0 5px 18px #0000000d}
+.card h3{margin-bottom:10px}
+.card p{color:#667085;line-height:1.5}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;margin-top:25px}
+.stat{background:#eef4ff;padding:20px;border-radius:12px;text-align:center}
+.stat strong{display:block;font-size:28px;color:#2563eb}
+.quiz{margin-top:30px;background:#172033;color:white;padding:25px;border-radius:16px}
+.quiz button{margin-top:15px;padding:10px 15px;border:0;border-radius:8px;cursor:pointer;font-weight:700}
+footer{text-align:center;padding:25px;color:#667085}
+@media(max-width:600px){.hero h1{font-size:32px}nav{width:100%}nav a{margin:0 6px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">SSC Prep Hub</div>
+  <nav>
+    <a href="#subjects">Subjects</a>
+    <a href="#practice">Practice</a>
+    <a href="#plan">Study Plan</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Crack SSC with Smart Preparation</h1>
+  <p>One simple dashboard for SSC CGL, CHSL, MTS and other exams — subjects, practice questions and a daily study plan.</p>
+  <a class="btn" href="#subjects">Start Preparing</a>
+</section>
+
+<section class="container" id="subjects">
+  <h2>Subjects</h2>
+  <div class="cards">
+    <div class="card"><h3>📘 English</h3><p>Grammar, vocabulary, error spotting, comprehension and PYQs.</p></div>
+    <div class="card"><h3>➗ Quantitative Aptitude</h3><p>Arithmetic, algebra, geometry and calculation practice.</p></div>
+    <div class="card"><h3>🧠 Reasoning</h3><p>Analogy, series, coding-decoding, puzzles and non-verbal reasoning.</p></div>
+    <div class="card"><h3>🌍 General Awareness</h3><p>History, geography, polity, science and current affairs.</p></div>
+  </div>
+</section>
+
+<section class="container" id="practice">
+  <h2>Practice Dashboard</h2>
+  <div class="stats">
+    <div class="stat"><strong>25</strong>Questions</div>
+    <div class="stat"><strong>30</strong>Minutes</div>
+    <div class="stat"><strong>4</strong>Subjects</div>
+  </div>
+  <div class="quiz">
+    <h3>Quick Quiz</h3>
+    <p style="margin-top:10px">Choose the correct synonym of <b>“Oblivious”</b>.</p>
+    <button onclick="check('A')">A. Unaware</button>
+    <button onclick="check('B')">B. Angry</button>
+    <button onclick="check('C')">C. Careful</button>
+    <p id="result" style="margin-top:15px;font-weight:bold"></p>
+  </div>
+</section>
+
+<section class="container" id="plan">
+  <h2>Daily Study Plan</h2>
+  <div class="cards">
+    <div class="card"><h3>1️⃣ Vocabulary</h3><p>30 minutes — learn and revise important SSC words.</p></div>
+    <div class="card"><h3>2️⃣ Grammar</h3><p>45 minutes — study one rule and solve PYQs.</p></div>
+    <div class="card"><h3>3️⃣ Maths</h3><p>60 minutes — concept + timed questions.</p></div>
+    <div class="card"><h3>4️⃣ Mock Analysis</h3><p>30 minutes — review every wrong answer.</p></div>
+  </div>
+</section>
+
+<footer>SSC Prep Hub • Practice consistently. Improve every day.</footer>
+
+<script>
+function check(answer){
+  const r=document.getElementById("result");
+  r.textContent = answer==="A" ? "✅ Correct! Oblivious = unaware." : "❌ Try again. Oblivious means unaware.";
+}
+</script>
+</body>
+</html>
